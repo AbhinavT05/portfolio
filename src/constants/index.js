@@ -69,6 +69,18 @@ export const PROJECTS = [
     icon: '💳',
   },
   {
+    title: 'MediPredict',
+    tagline: 'ML-Powered Disease Prediction System',
+    description:
+      'Full-stack machine learning app that predicts 41 diseases from 132 symptoms using a Random Forest classifier with 5-fold cross-validation and GridSearchCV tuning.',
+    tech: ['Python', 'FastAPI', 'Scikit-learn', 'React', 'Tailwind', 'Render'],
+    features: ['Random Forest Classifier', '5-Fold Cross-Validation', 'GridSearchCV Tuning', 'Confidence Scoring', 'REST API'],
+    live: 'https://medical-symptom-predictor.vercel.app',
+    github: 'https://github.com/abhinavT05/medical-symptom-predictor',
+    accent: '#ec4899',
+    icon: '🩺',
+  },
+  {
     title: 'Attendance Tracker',
     tagline: 'Smart Attendance & Risk Analytics',
     description:
@@ -110,6 +122,6 @@ export const EXPERIENCE = [
 export const ACHIEVEMENTS = [
   //{ value: 150,  suffix: '+', label: 'Problems Solved',       sub: 'LeetCode · GFG · HackerRank', icon: '🧩' },
   { value: 8.2,  suffix: '',  label: 'CGPA',                  sub: 'Information Science & Engg.', icon: '🎓', decimal: true },
-  { value: 3,    suffix: '',  label: 'Projects Shipped',       sub: 'Full-stack production apps',  icon: '🚀' },
-  { value: 1,    suffix: '',  label: 'Certifications',         sub: 'SQL · Forage SWE Simulation',  icon: '🏅' },
+  { value: 4,    suffix: '',  label: 'Projects Shipped',       sub: 'Full-stack + ML production',  icon: '🚀' },
+  { value: 2,    suffix: '',  label: 'Certifications',         sub: 'SQL · Forage SWE Simulation',  icon: '🏅' },
 ]
